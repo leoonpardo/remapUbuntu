@@ -1,0 +1,15 @@
+(defcfg
+  input  (device-file "/dev/input/event3")   ;; ajusta al número correcto
+  output (uinput-sink "KMonad output")
+  fallthrough true
+  allow-cmd true
+)
+
+(defsrc 
+  ,   ralt   [   ]   backspace   -   =   semicolon   '   \   .   /   rshift   up   f3   f4   v   3   4   5   down
+)
+
+
+(deflayer mylayer
+  f11    semicolon   o   u   b   n   m   l   g   j   tab   q   y   h   k   enter   backspace   i   t   v   up
+)
